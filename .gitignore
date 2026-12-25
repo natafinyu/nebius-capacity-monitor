@@ -1,0 +1,16 @@
+data/
+secrets/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+*.pem
+*.key
+*.parquet
+.env.*
+!.env.example
+ml/report_output/
+*credentials*.json

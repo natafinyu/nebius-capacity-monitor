@@ -1,0 +1,1 @@
+"""Nebius GPU capacity collector."""

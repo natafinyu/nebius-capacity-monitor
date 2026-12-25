@@ -1,0 +1,8 @@
+# Offline ML / analysis workflow (kept separate from the collector/dashboard image)
+scikit-learn>=1.5
+statsmodels>=0.14
+ruptures>=1.1
+matplotlib>=3.9
+jupyter>=1.1
+# optional, for matrix-profile pattern anomalies:
+# stumpy>=1.13

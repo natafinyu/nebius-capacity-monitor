@@ -1,0 +1,6 @@
+pyarrow>=17
+pandas>=2.2
+duckdb>=1.1
+streamlit>=1.40
+plotly>=5.24
+tenacity>=9.0

@@ -1,0 +1,5 @@
+# Runtime ML deps for live anomaly scoring in the collector container.
+# (Dev-only extras like jupyter/matplotlib live in requirements-ml.txt.)
+scikit-learn>=1.5
+statsmodels>=0.14
+ruptures>=1.1
